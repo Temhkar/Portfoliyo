@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Portfoliyo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&family=Shojumaru&display=swap"/>
+    <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor">
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="cursor-dot"  id="cursorDot"></div>
+  </div>
+
+  <!-- Nav -->
+  <nav>
+    <div class="nav-logo">Temhkar</div>
+    <div class="nav-links">
+      <a href="#hello">Hello World!</a>
+      <a href="#skills">Skills</a>
+      <a href="#showroom">Showroom</a>
+      <a href="#contact">Don't Be Shy</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="nav-drawer" id="drawer">
+    <a href="#hello"   onclick="closeDrawer()">Hello World!</a>
+    <a href="#skills"  onclick="closeDrawer()">Skills</a>
+    <a href="#showroom"onclick="closeDrawer()">Showroom</a>
+    <a href="#contact" onclick="closeDrawer()">Don't Be Shy</a>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section id="hello">
+    <div class="hero-bg-text">Portfolio</div>
+    <div class="hero-inner">
+      <h1 class="hero-name">E.Rakhmet</h1>
+      <p class="hero-sub">They talk a lot, I'm chasing the GOAT,<br>
+        I just ship the cleanest code.</p>
+      <p class="hero-desc">
+        Passionate about clean code and building things that actually matter.
+        Investing my time now to guarantee myself a future with a massive villa,
+        cool cars, and first-class flights. No courier shifts for me, hahaha.
+      </p>
+      <div class="hero-cta">
+        <a href="#showroom" class="btn btn-primary">View My Work</a>
+        <a href="#contact"  class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <img class="my_img_pc" src="./images/WhatsApp Image 2026-05-18 at 20.14.57 (2) (1).png" alt="Profile">
+    <div class="scroll-line">Scroll down</div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills">
+    <div class="section-header reveal">
+      <div class="section-number">01 / Skills</div>
+      <h2 class="section-title">The Arsenal</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card reveal reveal-delay-1">
+        <div class="skill-card-icon"><img src="./images/free-icon-code-11229207.png"></div>
+        <div class="skill-card-title">Programming Languages</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">HTML/CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">SQL</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>HTML/CSS</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Python</span><span>85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>JavaScript</span><span>75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal reveal-delay-2">
+        <div class="skill-card-icon"><img src="./images/free-icon-settings-3524636.png"></div>
+        <div class="skill-card-title"> Frameworks <span class="amp">&</span> Tools</div>
+        <div class="skill-tags">
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Aiogram</span>
+          <span class="skill-tag">SQLite</span>
+          <span class="skill-tag">Django</span>
+          <span class="skill-tag">REST API</span>
+          <span class="skill-tag">Tilda</span>
+          <span class="skill-tag">Git &amp; GitHub</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Tilda</span><span>95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>React</span><span>88%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal reveal-delay-3">
+        <div class="skill-card-icon"><img src="./images/free-icon-handshake-3439283.png"></div>
+        <div class="skill-card-title">Soft Skills</div>
+        <div class="skill-tags">
+          <span class="skill-tag soft">Fast Learner</span>
+          <span class="skill-tag soft">Problem Solving</span>
+          <span class="skill-tag soft">Communication</span>
+          <span class="skill-tag soft">Leadership</span>
+          <span class="skill-tag soft">Responsibility</span>
+          <span class="skill-tag soft">Strategic Thinking</span>
+          <span class="skill-tag soft">Resourcefulness</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Leadership</span><span>100%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="100"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Communication</span><span>95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── SHOWROOM ── -->
+  <section id="showroom">
+    <div class="section-header reveal">
+      <div class="section-number">02 / Showroom</div>
+      <h2 class="section-title">Selected Works</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-thumb" style="background: linear-gradient(135deg,#4e3346,#750b29);">
+          <div class="project-thumb-num">01</div>
+          <div class="project-thumb-label">Web App</div>
+          <div class="project-overlay"><a href="https://github.com" target="_blank">View Project ↗</a></div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Project Alpha</div>
+          <p class="project-desc">A full-stack web application with real-time features, user authentication, and a clean dashboard interface.</p>
+          <div class="project-stack">
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">Node.js</span>
+            <span class="stack-tag">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-thumb" style="background: linear-gradient(135deg,#750b29,#5a3537);">
+          <div class="project-thumb-num">02</div>
+          <div class="project-thumb-label">API / Backend</div>
+          <div class="project-overlay"><a href="https://github.com" target="_blank">View Project ↗</a></div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Project Beta</div>
+          <p class="project-desc">A robust REST API built for scalability. Includes rate limiting, JWT auth, and comprehensive documentation.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">Django</span>
+            <span class="stack-tag">Docker</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-thumb" style="background: linear-gradient(135deg,#5a3537,#4e3346);">
+          <div class="project-thumb-num">03</div>
+          <div class="project-thumb-label">Tool / CLI</div>
+          <div class="project-overlay"><a href="https://github.com" target="_blank">View Project ↗</a></div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Project Gamma</div>
+          <p class="project-desc">An automation tool that saves hours of repetitive work. Configurable, well-tested, and open-source.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">CLI</span>
+            <span class="stack-tag">Open Source</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="contact-layout">
+      <div class="contact-left reveal">
+        <div class="section-number">03 / Don't Be Shy</div>
+        <h2 class="section-title" style="font-size:clamp(2rem,4.5vw,3.5rem);">It's All About<br>Connections</h2>
+        <div class="section-line"></div>
+        <p class="contact-tagline">"It is literally true that you can succeed best and quickest by helping others to succeed."</p>
+        <p class="contact-note">It's all about connections, and I am the right one to have. I'm the contact in your list who turns raw ideas into powerful systems. If you need more than just an executor — someone to take full ownership and drive the project to the top — get in touch. Let's make history.</p>
+      </div>
+
+      <div class="contact-right">
+        <div class="contact-item reveal reveal-delay-1">
+          <div class="contact-icon"><img src="./images/free-icon-telephone-5037238.png"></div>
+          <div class="contact-info">
+            <div class="contact-info-label">Phone</div>
+            <div class="contact-info-value">
+              <a href="https://wa.me/77001004901">+7 700 100 4901</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item reveal reveal-delay-2">
+          <div class="contact-icon"><img src="./images/free-icon-email-5987346.png"></div>
+          <div class="contact-info">
+            <div class="contact-info-label">Email</div>
+            <div class="contact-info-value">
+              <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=GTvVlcSDbFfcZMGpzjXNZVNlPczSBXjfVPwGcCJwMVwPnCZWwHrBNNrHmwbGVwmjhhMLKxVnKHvzm">erika.rakhmet@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item reveal reveal-delay-3">
+          <div class="contact-icon"><img src="./images/free-icon-social-media-13651101.png"></div>
+          <div class="contact-info">
+            <div class="contact-info-label">GitHub</div>
+            <div class="contact-info-value">
+              <a href="https://github.com/Temhkar" target="_blank">github.com/Temhkar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 <span>Temhkar</span> — The end of the page. The beginning of our partnership.
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
